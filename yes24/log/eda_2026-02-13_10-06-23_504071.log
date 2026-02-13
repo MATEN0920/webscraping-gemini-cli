@@ -1,0 +1,39 @@
+2026-02-13 10:06:23.506 | INFO     | __main__:perform_eda:11 - Starting EDA for yes24/data/yes24_ai.csv
+2026-02-13 10:06:23.533 | INFO     | __main__:perform_eda:16 - Data loaded successfully.
+2026-02-13 10:06:23.551 | DEBUG    | __main__:perform_eda:17 - DataFrame head:
+                                                  제목  ...                                       상세페이지URL
+0                             된다! 하루 만에 끝내는 제미나이 활용법  ...  https://www.yes24.com/product/goods/163301895
+1                            요즘 바이브 코딩 안티그래비티 완벽 가이드  ...  https://www.yes24.com/product/goods/174658020
+2                                 누구나 아는 나만 모르는 제미나이  ...  https://www.yes24.com/product/goods/172517063
+3                             AI 시대의 질문력, 프롬프트 엔지니어링  ...  https://www.yes24.com/product/goods/150566390
+4  요즘 교사를 위한 에듀테크 5대장 : 캔바, 패들렛, 북크리에이터, 노션, 챗GPT...  ...  https://www.yes24.com/product/goods/169849422
+
+[5 rows x 11 columns]
+2026-02-13 10:06:23.559 | DEBUG    | __main__:perform_eda:18 - DataFrame info:
+None
+2026-02-13 10:06:23.574 | INFO     | __main__:perform_eda:32 - Data cleaned and prepared.
+2026-02-13 10:06:23.575 | INFO     | __main__:perform_eda:38 - Generating statistical summaries...
+2026-02-13 10:06:23.592 | INFO     | __main__:perform_eda:42 - Numeric Data Summary:
+        정가  판매가  리뷰수
+count  0.0  0.0  0.0
+mean   NaN  NaN  NaN
+std    NaN  NaN  NaN
+min    NaN  NaN  NaN
+25%    NaN  NaN  NaN
+50%    NaN  NaN  NaN
+75%    NaN  NaN  NaN
+max    NaN  NaN  NaN
+2026-02-13 10:06:23.593 | INFO     | __main__:perform_eda:43 - Publication Date Summary:
+count      0
+mean     NaT
+min      NaT
+25%      NaT
+50%      NaT
+75%      NaT
+max      NaT
+Name: 발행일, dtype: object
+2026-02-13 10:06:23.958 | INFO     | __main__:perform_eda:57 - Generated 'price_distribution.png'
+2026-02-13 10:06:24.244 | INFO     | __main__:perform_eda:70 - Generated 'top_publishers.png'
+2026-02-13 10:06:24.478 | INFO     | __main__:perform_eda:81 - Generated 'sales_reviews_scatter.png'
+2026-02-13 10:06:24.702 | INFO     | __main__:perform_eda:92 - Generated 'sales_price_scatter.png'
+2026-02-13 10:06:25.021 | INFO     | __main__:perform_eda:109 - Generated 'publication_trend.png'

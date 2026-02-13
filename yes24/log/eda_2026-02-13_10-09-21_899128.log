@@ -1,0 +1,41 @@
+2026-02-13 10:09:21.900 | INFO     | __main__:perform_eda:11 - Starting EDA for yes24/data/yes24_ai.csv
+2026-02-13 10:09:21.922 | INFO     | __main__:perform_eda:16 - Data loaded successfully.
+2026-02-13 10:09:21.942 | DEBUG    | __main__:perform_eda:17 - DataFrame head:
+                                                  제목  ...                                       상세페이지URL
+0                             된다! 하루 만에 끝내는 제미나이 활용법  ...  https://www.yes24.com/product/goods/163301895
+1                            요즘 바이브 코딩 안티그래비티 완벽 가이드  ...  https://www.yes24.com/product/goods/174658020
+2                                 누구나 아는 나만 모르는 제미나이  ...  https://www.yes24.com/product/goods/172517063
+3                             AI 시대의 질문력, 프롬프트 엔지니어링  ...  https://www.yes24.com/product/goods/150566390
+4  요즘 교사를 위한 에듀테크 5대장 : 캔바, 패들렛, 북크리에이터, 노션, 챗GPT...  ...  https://www.yes24.com/product/goods/169849422
+
+[5 rows x 11 columns]
+2026-02-13 10:09:21.951 | DEBUG    | __main__:perform_eda:18 - DataFrame info:
+None
+2026-02-13 10:09:21.965 | INFO     | __main__:perform_eda:49 - Data cleaned and prepared.
+2026-02-13 10:09:21.966 | INFO     | __main__:perform_eda:55 - Generating statistical summaries...
+2026-02-13 10:09:21.984 | INFO     | __main__:perform_eda:59 - Numeric Data Summary:
+                 정가           판매가         리뷰수
+count   1200.000000   1200.000000  1200.00000
+mean   21742.583333  20246.275000     8.82000
+std     9775.213928   8649.916845    17.44968
+min     6000.000000   5400.000000     0.00000
+25%    12000.000000  12000.000000     0.00000
+50%    20000.000000  18050.000000     1.00000
+75%    28000.000000  25200.000000    12.00000
+max    85000.000000  76500.000000   184.00000
+2026-02-13 10:09:21.985 | INFO     | __main__:perform_eda:60 - Publication Date Summary:
+count                   1200
+mean     2024-09-13 06:58:48
+min      2007-09-01 00:00:00
+25%      2024-08-01 00:00:00
+50%      2025-04-16 00:00:00
+75%      2025-10-01 00:00:00
+max      2026-03-01 00:00:00
+Name: 발행일, dtype: object
+2026-02-13 10:09:22.417 | INFO     | __main__:perform_eda:74 - Generated 'price_distribution.png'
+2026-02-13 10:09:22.800 | INFO     | __main__:perform_eda:87 - Generated 'top_publishers.png'
+2026-02-13 10:09:23.065 | INFO     | __main__:perform_eda:98 - Generated 'sales_reviews_scatter.png'
+2026-02-13 10:09:23.398 | INFO     | __main__:perform_eda:109 - Generated 'sales_price_scatter.png'
+2026-02-13 10:09:24.070 | INFO     | __main__:perform_eda:126 - Generated 'publication_trend.png'
+2026-02-13 10:09:25.193 | INFO     | __main__:perform_eda:142 - Generated 'title_wordcloud.png'
+2026-02-13 10:09:25.195 | INFO     | __main__:perform_eda:144 - EDA completed successfully.

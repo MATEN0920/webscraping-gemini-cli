@@ -1,0 +1,4 @@
+2026-02-13 10:05:31.707 | INFO     | __main__:perform_eda:11 - Starting EDA for yes24/data/yes24_ai.csv
+2026-02-13 10:05:31.732 | INFO     | __main__:perform_eda:16 - Data loaded successfully.
+2026-02-13 10:05:31.746 | INFO     | __main__:perform_eda:30 - Data cleaned and prepared.
+2026-02-13 10:05:31.747 | INFO     | __main__:perform_eda:36 - Generating statistical summaries...

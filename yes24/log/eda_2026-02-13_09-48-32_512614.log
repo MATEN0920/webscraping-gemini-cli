@@ -1,0 +1,11 @@
+2026-02-13 09:48:32.514 | INFO     | __main__:load_data:20 - Loading data from yes24/data/yes24_ai.csv
+2026-02-13 09:48:32.541 | INFO     | __main__:clean_data:30 - Cleaning data...
+2026-02-13 09:48:32.546 | INFO     | __main__:clean_data:37 - Data cleaning complete.
+2026-02-13 09:48:32.547 | INFO     | __main__:generate_visualizations:45 - Generating price distribution plot.
+2026-02-13 09:48:33.048 | INFO     | __main__:generate_visualizations:57 - Generating top publishers plot.
+2026-02-13 09:48:33.416 | INFO     | __main__:generate_visualizations:70 - Generating sales index vs. reviews plot.
+2026-02-13 09:48:35.240 | INFO     | __main__:generate_visualizations:82 - Generating sales index vs. price plot.
+2026-02-13 09:48:37.226 | INFO     | __main__:generate_visualizations:94 - Generating publication trend plot.
+2026-02-13 09:48:37.703 | INFO     | __main__:generate_visualizations:106 - Generating title word cloud.
+2026-02-13 09:48:39.710 | INFO     | __main__:generate_markdown_report:122 - Generating markdown report: yes24/agent_eda_yes24.md
+2026-02-13 09:48:39.779 | INFO     | __main__:generate_markdown_report:198 - Markdown report generated successfully.

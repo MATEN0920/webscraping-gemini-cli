@@ -1,0 +1,28 @@
+2026-02-13 10:05:55.049 | INFO     | __main__:perform_eda:11 - Starting EDA for yes24/data/yes24_ai.csv
+2026-02-13 10:05:55.076 | INFO     | __main__:perform_eda:16 - Data loaded successfully.
+2026-02-13 10:05:55.090 | INFO     | __main__:perform_eda:30 - Data cleaned and prepared.
+2026-02-13 10:05:55.090 | INFO     | __main__:perform_eda:36 - Generating statistical summaries...
+2026-02-13 10:05:55.107 | INFO     | __main__:perform_eda:40 - Numeric Data Summary:
+        정가  판매가  리뷰수
+count  0.0  0.0  0.0
+mean   NaN  NaN  NaN
+std    NaN  NaN  NaN
+min    NaN  NaN  NaN
+25%    NaN  NaN  NaN
+50%    NaN  NaN  NaN
+75%    NaN  NaN  NaN
+max    NaN  NaN  NaN
+2026-02-13 10:05:55.109 | INFO     | __main__:perform_eda:41 - Publication Date Summary:
+count      0
+mean     NaT
+min      NaT
+25%      NaT
+50%      NaT
+75%      NaT
+max      NaT
+Name: 발행일, dtype: object
+2026-02-13 10:05:55.473 | INFO     | __main__:perform_eda:55 - Generated 'price_distribution.png'
+2026-02-13 10:05:55.780 | INFO     | __main__:perform_eda:68 - Generated 'top_publishers.png'
+2026-02-13 10:05:56.018 | INFO     | __main__:perform_eda:79 - Generated 'sales_reviews_scatter.png'
+2026-02-13 10:05:56.260 | INFO     | __main__:perform_eda:90 - Generated 'sales_price_scatter.png'
+2026-02-13 10:05:56.581 | INFO     | __main__:perform_eda:107 - Generated 'publication_trend.png'
