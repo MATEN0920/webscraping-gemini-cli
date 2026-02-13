@@ -1,0 +1,35 @@
+2026-02-13 13:34:40.481 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 01
+2026-02-13 13:34:41.951 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 675 stores for p_sido_cd: 01
+2026-02-13 13:34:42.953 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 02
+2026-02-13 13:34:43.546 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 71 stores for p_sido_cd: 02
+2026-02-13 13:34:44.547 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 03
+2026-02-13 13:34:45.289 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 94 stores for p_sido_cd: 03
+2026-02-13 13:34:46.290 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 04
+2026-02-13 13:34:46.933 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 73 stores for p_sido_cd: 04
+2026-02-13 13:34:47.934 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 05
+2026-02-13 13:34:48.868 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 146 stores for p_sido_cd: 05
+2026-02-13 13:34:49.869 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 06
+2026-02-13 13:34:50.468 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 35 stores for p_sido_cd: 06
+2026-02-13 13:34:51.469 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 07
+2026-02-13 13:34:52.068 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 92 stores for p_sido_cd: 07
+2026-02-13 13:34:53.069 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 08
+2026-02-13 13:34:55.024 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 514 stores for p_sido_cd: 08
+2026-02-13 13:34:56.026 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 09
+2026-02-13 13:34:57.093 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 43 stores for p_sido_cd: 09
+2026-02-13 13:34:58.094 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 10
+2026-02-13 13:34:59.569 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 81 stores for p_sido_cd: 10
+2026-02-13 13:35:00.571 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 11
+2026-02-13 13:35:01.640 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 64 stores for p_sido_cd: 11
+2026-02-13 13:35:02.641 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 12
+2026-02-13 13:35:04.406 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 37 stores for p_sido_cd: 12
+2026-02-13 13:35:05.407 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 13
+2026-02-13 13:35:06.462 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 44 stores for p_sido_cd: 13
+2026-02-13 13:35:07.464 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 14
+2026-02-13 13:35:08.910 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 54 stores for p_sido_cd: 14
+2026-02-13 13:35:09.911 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 15
+2026-02-13 13:35:10.705 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 41 stores for p_sido_cd: 15
+2026-02-13 13:35:11.706 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 16
+2026-02-13 13:35:12.567 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 35 stores for p_sido_cd: 16
+2026-02-13 13:35:13.568 | INFO     | __main__:scrape_starbucks_stores:57 - Scraping stores for p_sido_cd: 17
+2026-02-13 13:35:14.537 | DEBUG    | __main__:scrape_starbucks_stores:68 - Found 15 stores for p_sido_cd: 17
+2026-02-13 13:35:15.877 | SUCCESS  | __main__:scrape_starbucks_stores:86 - Successfully scraped 2114 stores and saved to data\starbucks_ai.csv

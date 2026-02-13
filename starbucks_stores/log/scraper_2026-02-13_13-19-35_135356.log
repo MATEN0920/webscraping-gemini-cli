@@ -1,0 +1,36 @@
+2026-02-13 13:19:35.139 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 01
+2026-02-13 13:19:37.214 | INFO     | __main__:get_starbucks_stores:67 - Found 675 stores for sido_cd: 01
+2026-02-13 13:19:37.214 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 02
+2026-02-13 13:19:38.149 | INFO     | __main__:get_starbucks_stores:67 - Found 71 stores for sido_cd: 02
+2026-02-13 13:19:38.150 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 03
+2026-02-13 13:19:39.100 | INFO     | __main__:get_starbucks_stores:67 - Found 94 stores for sido_cd: 03
+2026-02-13 13:19:39.101 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 04
+2026-02-13 13:19:40.078 | INFO     | __main__:get_starbucks_stores:67 - Found 73 stores for sido_cd: 04
+2026-02-13 13:19:40.078 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 05
+2026-02-13 13:19:41.186 | INFO     | __main__:get_starbucks_stores:67 - Found 146 stores for sido_cd: 05
+2026-02-13 13:19:41.188 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 06
+2026-02-13 13:19:42.171 | INFO     | __main__:get_starbucks_stores:67 - Found 35 stores for sido_cd: 06
+2026-02-13 13:19:42.173 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 07
+2026-02-13 13:19:43.711 | INFO     | __main__:get_starbucks_stores:67 - Found 92 stores for sido_cd: 07
+2026-02-13 13:19:43.712 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 08
+2026-02-13 13:19:45.591 | INFO     | __main__:get_starbucks_stores:67 - Found 514 stores for sido_cd: 08
+2026-02-13 13:19:45.592 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 09
+2026-02-13 13:19:46.304 | INFO     | __main__:get_starbucks_stores:67 - Found 43 stores for sido_cd: 09
+2026-02-13 13:19:46.306 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 10
+2026-02-13 13:19:47.466 | INFO     | __main__:get_starbucks_stores:67 - Found 81 stores for sido_cd: 10
+2026-02-13 13:19:47.468 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 11
+2026-02-13 13:19:48.266 | INFO     | __main__:get_starbucks_stores:67 - Found 64 stores for sido_cd: 11
+2026-02-13 13:19:48.267 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 12
+2026-02-13 13:19:49.018 | INFO     | __main__:get_starbucks_stores:67 - Found 37 stores for sido_cd: 12
+2026-02-13 13:19:49.019 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 13
+2026-02-13 13:19:50.050 | INFO     | __main__:get_starbucks_stores:67 - Found 44 stores for sido_cd: 13
+2026-02-13 13:19:50.051 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 14
+2026-02-13 13:19:50.905 | INFO     | __main__:get_starbucks_stores:67 - Found 54 stores for sido_cd: 14
+2026-02-13 13:19:50.907 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 15
+2026-02-13 13:19:51.678 | INFO     | __main__:get_starbucks_stores:67 - Found 41 stores for sido_cd: 15
+2026-02-13 13:19:51.679 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 16
+2026-02-13 13:19:52.402 | INFO     | __main__:get_starbucks_stores:67 - Found 35 stores for sido_cd: 16
+2026-02-13 13:19:52.403 | INFO     | __main__:get_starbucks_stores:61 - Scraping stores for sido_cd: 17
+2026-02-13 13:19:53.389 | INFO     | __main__:get_starbucks_stores:67 - Found 15 stores for sido_cd: 17
+2026-02-13 13:19:53.516 | INFO     | __main__:get_starbucks_stores:83 - Saving 2114 stores to starbucks_stores/data/starbucks_ai.csv
+2026-02-13 13:19:53.650 | INFO     | __main__:get_starbucks_stores:85 - Scraping finished successfully.
